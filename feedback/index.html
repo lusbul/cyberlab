@@ -10,45 +10,63 @@
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#152b4b 0,var(--bg) 35rem);color:var(--text);font:1rem/1.6 system-ui,sans-serif}a{color:var(--blue);text-underline-offset:.2em}a:focus-visible,summary:focus-visible{outline:3px solid var(--mint);outline-offset:4px}.wrap{max-width:66rem;margin:auto;padding:1rem clamp(1rem,5vw,3rem) 3rem}.top{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding:.5rem 0 1rem}.brand,.kicker{font-weight:800;letter-spacing:.075em;color:var(--mint)}.top a{font-size:.95rem}
 .hero{padding:clamp(2rem,7vw,4.5rem) 0 1.5rem}.kicker{margin:0 0 .6rem;font-size:.84rem}h1{font-size:clamp(2.15rem,7vw,4.25rem);line-height:1.04;letter-spacing:-.04em;margin:0 0 1rem}h1 span{color:var(--mint)}.lead{font-size:clamp(1rem,3vw,1.2rem);max-width:41rem;color:var(--muted)}.jump{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.35rem 0 0}.jump a{border:1px solid var(--line);border-radius:999px;padding:.35rem .8rem;background:var(--card)}
 section{margin-block:1.55rem 2rem;scroll-margin:.8rem}h2{font-size:1.55rem;margin:0 0 .65rem}h3{font-size:1.13rem;line-height:1.3;margin:.6rem 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17.5rem),1fr));gap:.85rem}.card,details,.note{border:1px solid var(--line);border-radius:1rem;background:var(--card);padding:1rem 1.15rem}.card p{margin:.4rem 0 0}.status{display:inline-block;padding:.13rem .58rem;border:1px solid currentColor;border-radius:999px;font-size:.83rem;font-weight:750}.done{color:var(--mint)}.plan{color:var(--amber)}.heard{color:var(--blue)}.muted{color:var(--muted)}details+details{margin-top:.6rem}summary{cursor:pointer;font-weight:750}details p{margin:.65rem 0 .15rem}.note{background:transparent}.note p{margin:.45rem 0}.note h2{font-size:1.2rem}footer{border-top:1px solid var(--line);padding-top:1rem;color:var(--muted)}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(12rem,1fr);align-items:center;gap:clamp(1rem,4vw,2.5rem)}.winter-art{width:100%;max-width:21rem;justify-self:end;height:auto;filter:drop-shadow(0 .9rem 1.25rem #030a14aa)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card{overflow-wrap:anywhere}blockquote{margin:.65rem 0;padding:.4rem .8rem;border-inline-start:3px solid var(--blue);background:#0b172b;border-radius:0 .6rem .6rem 0;color:#dfeeff}blockquote p,.card blockquote p{margin:0}.card .reply{margin:.9rem 0 .12rem}.thanks blockquote{margin:0;padding:.8rem 1rem}.foot-note{margin-bottom:.3rem}.season{color:var(--amber)}@media(max-width:44rem){.hero{grid-template-columns:1fr}.winter-art{width:min(100%,17rem);justify-self:start}.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header class="top"><span class="brand">⌘ CYBERLAB</span><a href="../">До каталогу місій</a></header>
 <main>
-<div class="hero">
+<div class="hero"><div class="hero-copy">
 <p class="kicker">ПІСЛЯ ПЕРШИХ ДЕСЯТИ МІСІЙ</p>
 <h1>Ви написали.<br><span>Ми відповідаємо.</span></h1>
 <p class="lead">Ви помітили, де квест захоплює, де відповідь надто очевидна, а де бракує пояснення. Ось що вже змінилося і що ми ще обдумуємо.</p>
-<nav class="jump" aria-label="Розділи сторінки"><a href="#done">✓ Виправили</a><a href="#ideas">◷ Розглядаємо</a><a href="#qa">? Запитали</a></nav>
-</div>
+<nav class="jump" aria-label="Розділи сторінки"><a href="#done">✓ Виправили</a><a href="#ideas">◷ Розглядаємо</a><a href="#qa">? Запитали</a><a href="#thanks">♡ Подяка</a></nav>
+</div><svg class="winter-art" viewBox="0 0 328 250" role="img" aria-label="Робокіт у різдвяній шапці поруч із ялинкою на снігу" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="winter-sky" x2="0" y2="1"><stop stop-color="#15355a"/><stop offset="1" stop-color="#0b1830"/></linearGradient><linearGradient id="pine" x2="0" y2="1"><stop stop-color="#46c9a4"/><stop offset="1" stop-color="#0c725f"/></linearGradient></defs>
+<rect x="1" y="1" width="326" height="248" rx="28" fill="url(#winter-sky)" stroke="#476783"/>
+<g fill="#d4efff" opacity=".78"><circle cx="32" cy="43" r="3"/><circle cx="54" cy="92" r="4"/><circle cx="90" cy="31" r="2"/><circle cx="176" cy="68" r="3"/><circle cx="280" cy="133" r="3"/><circle cx="260" cy="37" r="3"/><circle cx="285" cy="77" r="4"/><circle cx="303" cy="48" r="2"/><circle cx="194" cy="32" r="2"/><circle cx="309" cy="158" r="2"/><circle cx="26" cy="148" r="2"/></g>
+<path d="M2 190Q78 158 158 185T326 185v36q0 27-27 27H29q-27 0-27-27Z" fill="#29486b"/>
+<path d="M2 214q89-28 168-2t156-1v9q0 28-28 28H30q-28 0-28-28Z" fill="#d8edfc"/>
+<rect x="117" y="171" width="14" height="29" rx="4" fill="#91695e"/>
+<path d="M124 45 77 117h22l-42 64h134l-42-64h22Z" fill="url(#pine)"/>
+<path d="M91 98q26 18 65-1M78 144q51 20 93-4" fill="none" stroke="#c2f9e9" stroke-width="3" stroke-linecap="round"/>
+<path d="m124 25 5 11 12 1-9 8 2 12-10-6-10 6 2-12-9-8 12-1Z" fill="#ffd481"/>
+<g fill="#ffd481"><circle cx="112" cy="94" r="5"/><circle cx="138" cy="151" r="5"/></g><g fill="#f596a4"><circle cx="142" cy="111" r="5"/><circle cx="100" cy="151" r="5"/></g>
+<g stroke-linejoin="round"><path d="m203 151-9-31 28 15h30l27-15-8 32" fill="#8fabc6" stroke="#e2f3ff" stroke-width="2"/><rect x="195" y="143" width="84" height="57" rx="25" fill="#b9d2e8" stroke="#e2f3ff" stroke-width="2"/><rect x="204" y="156" width="66" height="30" rx="14" fill="#102341"/><path d="M215 170q5-6 10 0m24 0q5-6 10 0m-25 4 3 3 3-3" fill="none" stroke="#85f3ca" stroke-width="2.8" stroke-linecap="round"/><path d="M210 144q5-31 23-43t41 19l-18-1-1 25Z" fill="#c85065"/><path d="m210 143 44 2" stroke="#fff5e7" stroke-width="10" stroke-linecap="round"/><circle cx="276" cy="122" r="8" fill="#fff5e7"/><rect x="218" y="198" width="38" height="8" rx="4" fill="#eea5a8"/></g>
+<path d="M276 206h30v25h-30Z" fill="#a85d8f"/><path d="M290 204v27m-15-21h32" stroke="#ffd481" stroke-width="3"/><path d="M50 211h31v22H50Z" fill="#498bd5"/><path d="M64 208v25m-15-17h33" stroke="#ffd481" stroke-width="3"/>
+</svg></div>
+
 <section id="done" aria-labelledby="done-title">
-<h2 id="done-title">Що вже змінилося</h2>
-<div class="grid">
-<article class="card"><span class="status done">✓ Виправили</span><h3>Старий бот не відповідав наприкінці</h3><p>Тепер місії 01 і 02 можна пройти у вебботі прямо на сайті. Для завершення не треба чекати відповіді в Telegram.</p></article>
-<article class="card"><span class="status done">✓ Уже доступно</span><h3>Де шукати свої висновки?</h3><p>Наприкінці веббота місії 01 є кнопка «Зберегти PDF-звіт», а місії 02 — «Зберегти звіт як PDF». Це збереження на ваш пристрій, а не автоматичне надсилання викладачці.</p></article>
-<article class="card"><span class="status done">✓ Виправили</span><h3>Де знайти форму після місії?</h3><p>Форми місій 01 і 10 тепер доступні і зі сторінки місії, і з веббота.</p></article>
-</div>
-</section>
+<h2 id="done-title">Що вже змінилося</h2><div class="grid">
+<article class="card"><span class="status done">✓ Уже на сайті</span><h3>Коли бот мовчав</h3><blockquote><p>«при закінченні квесту в чат боті після написання OSINS відповіді не дочекалися»</p></blockquote><p class="reply"><strong>Наша відповідь:</strong> Дякуємо, що написали, на якому кроці це сталося. Зараз місії 01 і 02 можна завершити у вебботі на сайті, не чекаючи відповіді в Telegram. ✅</p></article>
+<article class="card"><span class="status done">✓ Уже на сайті</span><h3>Куди подіти свої відповіді?</h3><blockquote><p>«не очевидно куди прикрипляти відповіді»</p></blockquote><p class="reply"><strong>Наша відповідь:</strong> У фіналі вебботів 01 і 02 є кнопка збереження звіту як PDF. Вона зберігає файл на ваш пристрій, а не надсилає його викладачці. Форми місій 01 і 10 тепер відкриваються і зі сторінок місій, і з вебботів. 📎</p></article>
+</div></section>
 <section id="ideas" aria-labelledby="ideas-title">
-<h2 id="ideas-title">Що беремо до розгляду</h2>
-<div class="grid">
-<article class="card"><span class="status plan">◷ Розглядаємо</span><h3>«Хочеться складніше»</h3><p>Ідея: додати необов’язковий виклик, у якому треба обрати між двома правдоподібними версіями й пояснити, які докази вирішальні.</p></article>
-<article class="card"><span class="status plan">◷ Розглядаємо</span><h3>«Дайте підказку, але не відповідь»</h3><p>Почули прохання про короткі письмові підказки до двійкового коду й координат. Ідея: давати їх по одній, щоб ті, хто хоче, могли спробувати самостійно.</p></article>
-<article class="card"><span class="status heard">💚 Почули</span><h3>Пошук на карті та розслідування за фото</h3><p>Дякуємо! Особливо сподобалась ідея спершу дослідити навчальне фото без ШІ, а вже потім порівняти результати. Один збіг ще не доказ.</p></article>
-</div>
-</section>
+<h2 id="ideas-title">Що беремо до розгляду</h2><div class="grid">
+<article class="card"><span class="status plan">◷ Розглядаємо</span><h3>Правильна відповідь надто помітна</h3><blockquote><p>«багато запитань є занадто легкими і деякі варіанти відповіді в них прям абсурдні»</p></blockquote><blockquote><p>«надто очевидні варіанти відповідей»</p></blockquote><blockquote><p>«Всі правильні відповіді тільки перші»</p></blockquote><p class="reply"><strong>Наша відповідь:</strong> Перевіримо і порядок, і самі варіанти. Добре запитання має змушувати звернутися до доказів, а не вгадувати за місцем відповіді. 🔍</p></article>
+<article class="card"><span class="status plan">◷ Розглядаємо</span><h3>Додайте виклик для тих, кому легко</h3><blockquote><p>«тест легкий, можно було зробити трохи складніше»</p></blockquote><blockquote><p>«Квест доволі цікавий, але доволі простий, не рівень цикади.»</p></blockquote><p class="reply"><strong>Наша відповідь:</strong> Є ідея бонусного раунду: дві правдоподібні версії, а ви вирішуєте, яка краще підтверджується доказами. Основний маршрут залишиться доступним для тих, хто тільки починає. 🧩</p></article>
+<article class="card"><span class="status plan">◷ Розглядаємо</span><h3>Підказка саме там, де застрягли</h3><blockquote><p>«потрібне письмове подробне пояснення для завдань такого рівня»</p></blockquote><blockquote><p>«Було б добре додати більше підказок до розшифрування двійкового коду та координат, щоб завдання було зрозумілішим»</p></blockquote><p class="reply"><strong>Наша відповідь:</strong> Ідея: перша підказка спрямовує, друга показує один крок на іншому прикладі. Відповідь на сам квест не підказуємо. 💡</p></article>
+<article class="card"><span class="status heard">💚 Почули</span><h3>Пошукаємо самі, а тоді порівняємо з ШІ</h3><blockquote><p>«мені було цікаво дізнаватися, що вміє ШІ робити з картинкою»</p></blockquote><blockquote><p>«може бути, що без ШІ робити OSINT було б цікавіше, але складніше.»</p></blockquote><blockquote><p>«совпадіння одного елементу недостатньо»</p></blockquote><p class="reply"><strong>Наша відповідь:</strong> Ідея для наступного завдання: спочатку дослідити навчальне фото самостійно, потім перевірити версію ШІ. І так: одного збігу недостатньо. 🔎</p></article>
+</div></section>
 <section id="qa" aria-labelledby="qa-title">
 <h2 id="qa-title">Ви запитали</h2>
-<details><summary>Коли будемо «ламати Пентагон»?</summary><p>Пентагон залишимо в спокої 🙂. І чужий трафік не чіпаємо. Розбираємо підготовлені навчальні записи й тренуємося відрізняти спостереження від припущення. У професійній кібербезпеці межі роботи визначає чіткий дозвіл.</p></details>
-<details><summary>Чи можна довіряти ШІ, якщо він упізнав місце на фото?</summary><p>Сприймайте відповідь як версію. Пошукайте незалежні ознаки, які її підтверджують: наприклад, збіг напису та вигляду будівлі з надійним джерелом. Якщо доказів бракує, так і скажіть.</p></details>
+<article class="card"><h3>А коли вже «ламати Пентагон»? 😄</h3>
+<blockquote><p>«і будемо перехоплювати трафік однокласників?»</p></blockquote>
+<p class="reply"><strong>Наша відповідь:</strong> Пентагон і трафік однокласників залишимо в спокої. На заняттях розбираємо навчальні записи. У реальній роботі аналізують лише те, на що мають чіткий дозвіл. 🛡️</p></article>
 </section>
-<section class="note" aria-labelledby="coverage-title">
+<section id="thanks" aria-labelledby="thanks-title">
+<h2 id="thanks-title">Дякуємо за ваші схвальні відгуки 💛</h2>
+<p>Раді, що вам сподобалися розслідування, пошук на карті й завдання про власну цифрову безпеку. Ось кілька ваших відгуків:</p>
+<div class="grid thanks">
+<blockquote><p>«цікавий тест, сподобалося шукати ці координати на карті»</p></blockquote><blockquote><p>«Квест був дуже цікавим та пізнавальним. Усе було зрозуміло»</p></blockquote><blockquote><p>«Він допоміовг краще зрозуміти, як захищати особисті дані в інтернеті»</p></blockquote><blockquote><p>«Гарно поєднувати теорію одразу з практикою»</p></blockquote>
+</div></section><section class="note" aria-labelledby="coverage-title">
 <h2 id="coverage-title">Звідки цей огляд</h2>
-<p class="muted">Перевірили Google Форми місій 01–10: 253 надсилання у восьми формах, не 253 окремі учасники. Для цієї сторінки використали 31 заповнене поле з питаннями та зауваженнями зі спільної ранньої форми місій 01–02. Форми 03–09 містять завдання тесту, але не мають окремого поля для відгуку; у формі 10 відповідей на момент огляду не було. Окремих повідомлень зі старого Telegram-бота цей огляд не охоплює.</p>
+<p class="muted">Перевірили Google Форми місій 01–10: 253 надсилання у восьми формах, не 253 окремі учасники. Для цієї сторінки використали 31 заповнене поле з питаннями та зауваженнями з ранньої форми, на яку вели посилання з місій 01–02. Тут наведено анонімні уривки зі збереженням написання. Форми 03–09 містять завдання тесту, але не мають окремого поля для відгуку; у формі 10 відповідей на момент огляду не було. Окремих повідомлень зі старого Telegram-бота цей огляд не охоплює.</p>
 </section>
 </main>
-<footer>Дякуємо, що допомагаєте робити CyberLab кращим. 🔎</footer>
+<footer><p class="foot-note">Дякуємо, що допомагаєте робити CyberLab кращим. 🔎</p><p class="season">Теплих і спокійних свят! 🎄</p></footer>
 </div>
 </body>
 </html>
